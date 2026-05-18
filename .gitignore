@@ -1,0 +1,40 @@
+# Ghost CMS — installed core & runtime
+website/versions/
+website/current
+
+# Ghost runtime state
+website/.ghost-cli
+website/.ghostpid
+
+# Ghost bundled themes (symlinks into versions/)
+website/content/themes/casper
+website/content/themes/source
+
+# Ghost content — database, uploads, generated files
+website/content/data/
+website/content/images/
+website/content/files/
+website/content/media/
+website/content/logs/
+website/content/public/
+website/content/apps/
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+
+# Claude Code tooling
+.claude/
+.skill-archive/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride

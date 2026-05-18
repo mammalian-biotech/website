@@ -1,0 +1,55 @@
+{{!< default}}
+
+<section class="site-hero">
+    <div class="container">
+        <div class="site-hero-inner">
+            <p class="site-hero-label">{{@site.title}}</p>
+            <p class="site-hero-description">{{@site.description}}</p>
+        </div>
+    </div>
+</section>
+
+<div class="research-strip">
+    <div class="container">
+        <div class="research-strip-inner">
+            <span class="research-strip-label">Current Research</span>
+            <div class="research-strip-projects">
+                <a href="/pure-culture/" class="research-strip-project">Pure Culture <span class="research-strip-status">Active</span></a>
+                <a href="/form/" class="research-strip-project">Form <span class="research-strip-status">Active</span></a>
+                <a href="/projects/#marrow" class="research-strip-project">Marrow <span class="research-strip-status">Research Phase</span></a>
+                <a href="/projects/#gradient" class="research-strip-project">Gradient <span class="research-strip-status">Longitudinal Study</span></a>
+                <a href="/projects/#station" class="research-strip-project">Station <span class="research-strip-status">Preliminary</span></a>
+                <a href="/projects/#host" class="research-strip-project">Host <span class="research-strip-status research-strip-status--restricted">Restricted</span></a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <div class="post-feed-wrap">
+        <div class="section-header">
+            <span class="section-title">Recent</span>
+        </div>
+        <div class="post-feed">
+            {{#foreach posts}}
+            {{> post-card}}
+            {{/foreach}}
+        </div>
+    </div>
+
+    {{#if pagination.prev}}{{#if pagination.next}}
+    <nav class="pagination">
+        <div>
+            {{#if pagination.prev}}
+            <a href="{{pagination.prev}}" class="pagination-link">← Newer</a>
+            {{/if}}
+        </div>
+        <span class="pagination-info">{{pagination.page}} / {{pagination.pages}}</span>
+        <div>
+            {{#if pagination.next}}
+            <a href="{{pagination.next}}" class="pagination-link">Older →</a>
+            {{/if}}
+        </div>
+    </nav>
+    {{/if}}{{/if}}
+</div>

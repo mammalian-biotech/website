@@ -1,0 +1,28 @@
+{{!< default}}
+
+<div class="container">
+    <div class="post-feed-wrap">
+        <div class="section-header">
+            <span class="section-title">All Posts</span>
+        </div>
+        <div class="post-feed">
+            {{#foreach posts}}
+            {{> post-card}}
+            {{/foreach}}
+        </div>
+    </div>
+
+    <nav class="pagination">
+        <div>
+            {{#if pagination.prev}}
+            <a href="{{pagination.prev}}" class="pagination-link">← Newer</a>
+            {{/if}}
+        </div>
+        <span class="pagination-info">{{pagination.page}} / {{pagination.pages}}</span>
+        <div>
+            {{#if pagination.next}}
+            <a href="{{pagination.next}}" class="pagination-link">Older →</a>
+            {{/if}}
+        </div>
+    </nav>
+</div>

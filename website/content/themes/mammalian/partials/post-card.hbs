@@ -1,0 +1,15 @@
+<article class="post-card">
+    <div class="post-card-meta">
+        <time class="post-card-date" datetime="{{date format="YYYY-MM-DD"}}">{{date format="DD MMM YYYY"}}</time>
+        {{#primary_tag}}
+        <span class="post-card-tag">{{name}}</span>
+        {{/primary_tag}}
+    </div>
+    <a href="{{url}}" class="post-card-link">
+        <h2 class="post-card-title">{{title}}</h2>
+        {{#if excerpt}}
+        <p class="post-card-excerpt">{{excerpt words="28"}}</p>
+        {{/if}}
+    </a>
+    <div class="post-card-author">{{primary_author.name}}</div>
+</article>

@@ -1,0 +1,13 @@
+<header class="site-nav">
+    <div class="container">
+        <a href="{{@site.url}}" class="nav-logo">{{@site.title}}</a>
+        <nav class="nav-links" aria-label="Primary navigation">
+            {{#foreach navigation}}
+            <a href="{{url absolute="true"}}">{{label}}</a>
+            {{/foreach}}
+            {{#foreach secondary_navigation}}
+            <a href="{{url absolute="true"}}">{{label}}</a>
+            {{/foreach}}
+        </nav>
+    </div>
+</header>

@@ -1,0 +1,29 @@
+{
+  "url": "http://localhost:2370/",
+  "server": {
+    "port": 2370,
+    "host": "127.0.0.1"
+  },
+  "database": {
+    "client": "sqlite3",
+    "connection": {
+      "filename": "/Users/thinkmore/Documents/projects/thinkmorestupidless/mammalian-biotech/website/content/data/ghost-local.db"
+    }
+  },
+  "mail": {
+    "transport": "Direct"
+  },
+  "logging": {
+    "transports": [
+      "file",
+      "stdout"
+    ]
+  },
+  "process": "local",
+  "security": {
+    "staffDeviceVerification": false
+  },
+  "paths": {
+    "contentPath": "/Users/thinkmore/Documents/projects/thinkmorestupidless/mammalian-biotech/website/content"
+  }
+}

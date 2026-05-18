@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Not Found — {{@site.title}}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="{{asset "css/screen.css"}}">
+    {{ghost_head}}
+</head>
+<body class="error-template">
+
+    {{> navigation}}
+
+    <div class="error-page">
+        <div class="container">
+            <p class="error-code">404</p>
+            <h1 class="error-title">Page not found.</h1>
+            <p class="error-message">The page you were looking for does not exist. It may have been removed, relocated, or was never here.</p>
+            <a href="{{@site.url}}" class="btn">Return to homepage</a>
+        </div>
+    </div>
+
+    {{ghost_foot}}
+</body>
+</html>

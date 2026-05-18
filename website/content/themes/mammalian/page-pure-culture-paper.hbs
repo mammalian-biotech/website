@@ -1,0 +1,35 @@
+{{!< default}}
+
+{{#post}}
+
+<div class="paper-wrap">
+    <div class="paper-actions no-print">
+        <div class="container">
+            <a href="/pure-culture/" class="paper-back-link">← Pure Culture Project</a>
+            <button class="paper-print-btn" onclick="window.print()">Save as PDF</button>
+        </div>
+    </div>
+
+    <article class="paper-document">
+        <div class="paper-header">
+            <div class="paper-institution">Mammalian Biotech — Research Division</div>
+            <h1 class="paper-title">{{title}}</h1>
+            {{#if custom_excerpt}}
+            <p class="paper-subtitle">{{custom_excerpt}}</p>
+            {{/if}}
+            <div class="paper-meta">
+                {{#foreach authors}}
+                <span class="paper-author">{{name}}</span>{{#unless @last}}, {{/unless}}
+                {{/foreach}}
+                <span class="paper-date">{{date format="MMMM YYYY"}}</span>
+            </div>
+            <div class="paper-rule"></div>
+        </div>
+
+        <div class="paper-content gh-content {{post_class}}">
+            {{content}}
+        </div>
+    </article>
+</div>
+
+{{/post}}

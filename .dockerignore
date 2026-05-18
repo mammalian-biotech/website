@@ -1,0 +1,37 @@
+# Ghost runtime — not needed in image
+website/versions/
+website/current
+website/content/data/
+website/content/images/
+website/content/files/
+website/content/media/
+website/content/logs/
+website/content/public/
+website/content/apps/
+website/content/themes/casper
+website/content/themes/source
+
+# Local Ghost config
+website/config.development.json
+website/.ghost-cli
+website/.ghostpid
+
+# Python scripts & brain — not needed in image
+brain/
+assets/
+*.py
+*.js
+
+# Dependencies
+node_modules/
+
+# VCS & tooling
+.git/
+.github/
+.claude/
+.skill-archive/
+
+# macOS & project artefacts
+.DS_Store
+*.pdf
+*.pages
